@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Basketoo | سوپرمارکت آنلاین</title>
+    <link rel="icon" type="image/png" href="images/icons/basketoo_cart_icon.png">
+    <link rel="apple-touch-icon" href="images/icons/basketoo_cart_icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+    <header class="top">
+        <div class="wrap bar">
+            <a class="logo" href="#">
+                <img src="images/icons/basketoo_logo.png" alt="Basketoo" class="logo-img">
+            </a>
+            <nav class="main-nav" aria-label="منوی اصلی">
+                <a href="#shop" class="nav-shop-btn">🛒 فروشگاه</a>
+                <a href="about.html">درباره ما</a>
+            </nav>
+            <label class="search">
+                <input id="q" type="search" placeholder="جستجو در ۲۰۰ محصول…" aria-label="جستجوی محصول">
+            </label>
+            <button class="cartbtn" id="openCart" aria-label="سبد خرید">🧺<b id="cnt">۰</b></button>
+            <div class="auth-section" id="authSection">
+                <!-- محتوای این بخش توسط جاوااسکریپت پر می‌شود -->
+                <button class="login-btn" id="openAuthModal" aria-label="ورود یا ثبت نام">
+                    <span>👤</span>
+                    <span>ورود / ثبت نام</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero" aria-labelledby="h1">
+            <div class="hero-glow"></div>
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span>
+                    تخفیف ویژه — فقط امروز
+                </div>
+                <h1 id="h1">
+                    <span class="hero-title-accent">جمعه سیاه</span>
+                    <br>
+                    <span class="hero-title-main">تنقلات و انرژی‌زا</span>
+                </h1>
+                <p class="hero-desc">
+                    تا <strong>۵۰٪ تخفیف</strong> روی همه‌ی تنقلات و نوشیدنی‌های انرژی‌زا.
+                    فرصت را از دست نده — پیشنهادها محدودند.
+                </p>
+                <div class="cd-wrap">
+                    <div class="cd-label">تا پایان تخفیف</div>
+                    <div class="cd" id="bfcd" aria-label="زمان باقی‌مانده تا پایان جمعه سیاه"></div>
+                </div>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" id="bfgo">
+                        مشاهده تخفیف‌ها
+                        <span class="btn-arrow">←</span>
+                    </button>
+                    <a href="#shop" class="btn btn-ghost">همه محصولات</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>+۲۰۰</strong>
+                        <small>محصول</small>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <strong>۵۰٪</strong>
+                        <small>حداکثر تخفیف</small>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <strong>۲۴/۷</strong>
+                        <small>پشتیبانی</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-grid" id="bfmini"></div>
+        </section>
+            <div class="wrap">
+                <section class="ft" aria-labelledby="ftt">
+                    <div class="ft-info">
+                        <div class="ic"><img class="ic-img" src="images/icons/basketoo_cart_icon.png"></div>
+                        <h2 id="ftt">BasketTime</h2>
+                        <p>۲۰ محصول ویژه، هر ۲ ساعت یک‌بار عوض می‌شود</p>
+                        <div class="ft-t" id="ftt2">۰۰:۰۰:۰۰</div>
+                    </div>
+                    <div class="rail" id="rail"></div>
+                    <button class="arrow l" id="rl" aria-label="بعدی">›</button>
+                    <button class="arrow r" id="rr" aria-label="قبلی">‹</button>
+                </section>
+
+                <section id="shop" aria-labelledby="sh">
+                    <div class="sec-h">
+                        <h2 id="sh">همه‌ی محصولات</h2>
+                        <span id="res"></span>
+                    </div>
+                    <div class="chips" id="chips" role="group" aria-label="دسته‌بندی"></div>
+                    <div class="grid" id="grid"></div>
+                    <button class="more" id="more">نمایش بیشتر</button>
+                </section>
+            </div>    
+    </main>
+    <footer>Basketoo | More than shopping</footer>
+    <div class="ov" id="ov"></div>
+    <aside class="drawer" id="drawer" aria-label="سبد خرید" aria-hidden="true">
+        <div class="dh">
+            <h2>سبد خرید</h2>
+            <button class="x" id="closeCart" aria-label="بستن">✕</button>
+        </div>
+        <div class="items" id="items"></div>
+        <div class="df" id="df"></div>
+    </aside>
+    <!-- ==================== مودال ورود / ثبت نام ==================== -->
+    <div class="auth-overlay" id="authOverlay"></div>
+
+    <div class="auth-modal" id="authModal" aria-hidden="true" role="dialog" aria-labelledby="authTitle">
+        <button class="auth-close" id="closeAuthModal" aria-label="بستن">✕</button>
+        
+        <div class="auth-header">
+            <h2 id="authTitle">ورود به تازه‌مارکت</h2>
+            <p id="authSubtitle">برای ادامه، وارد حساب کاربری خود شوید.</p>
+        </div>
+
+        <form id="authForm" novalidate>
+            <!-- نام (فقط در حالت ثبت نام) -->
+            <div class="auth-field" id="nameField" style="display: none;">
+                <label for="authName">نام و نام خانوادگی</label>
+                <input type="text" id="authName" placeholder="مثلاً: علی رضایی">
+            </div>
+
+            <!-- ایمیل / شماره موبایل -->
+            <div class="auth-field">
+                <label for="authEmail">ایمیل یا شماره موبایل</label>
+                <input type="text" id="authEmail" placeholder="example@mail.com" dir="ltr">
+            </div>
+
+            <!-- رمز عبور -->
+            <div class="auth-field">
+                <label for="authPassword">رمز عبور</label>
+                <input type="password" id="authPassword" placeholder="••••••••" dir="ltr">
+            </div>
+
+            <!-- دکمه ارسال -->
+            <button type="submit" class="auth-submit" id="authSubmitBtn">ورود به حساب</button>
+            
+            <p class="auth-message" id="authMessage"></p>
+        </form>
+
+        <!-- لینک جابجایی بین ورود و ثبت نام -->
+        <div class="auth-footer">
+            <span id="authSwitchText">حساب کاربری ندارید؟</span>
+            <button type="button" class="auth-switch-btn" id="authSwitchBtn">ثبت نام کنید</button>
+        </div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <!-- ==================== بنر تصویری جمعه سیاه ==================== -->
+    <div class="bf-banner-overlay" id="bfBannerOverlay">
+        <div class="bf-banner-card" style="background-image: url('./images/blackFriday.jpeg');">
+            <div class="bf-banner-dark-overlay"></div>
+            
+            <button class="bf-banner-close" id="closeBfBanner" aria-label="بستن بنر">✕</button>
+            
+            <div class="bf-banner-content">
+                <div class="bf-banner-badge">
+                    <span class="pulse-dot"></span>
+                    پیشنهاد محدود
+                </div>
+                <h2>⚫ جمعه سیاه Basketoo</h2>
+                <p>تا <strong>۵۰٪ تخفیف</strong> روی تنقلات و نوشیدنی‌های انرژی‌زا. همین حالا خرید خود را نهایی کنید!</p>
+                <button class="bf-banner-go-btn" id="bfBannerGoBtn">مشاهده تخفیف‌ها</button>
+            </div>
+        </div>
+    </div>
+    <!-- ==================== نوار ناوبری پایین (فقط موبایل) ==================== -->
+    <nav class="bottom-nav" id="bottomNav" aria-label="ناوبری موبایل">
+        <a href="#" class="bottom-nav-item active" data-nav="home">
+            <span class="nav-icon">🏠</span>
+            <span class="nav-label">خانه</span>
+        </a>
+        <button class="bottom-nav-item" id="openCategoryMenu" aria-label="دسته‌بندی‌ها">
+            <span class="nav-icon">📂</span>
+            <span class="nav-label">دسته‌بندی</span>
+        </button>
+        <a href="#shop" class="bottom-nav-item" data-nav="shop">
+            <span class="nav-icon">🛒</span>
+            <span class="nav-label">فروشگاه</span>
+        </a>
+        <button class="bottom-nav-item" id="openCartMobile" aria-label="سبد خرید">
+            <span class="nav-icon">🧺</span>
+            <span class="nav-label">سبد</span>
+            <b class="nav-badge" id="mobileCartCount">۰</b>
+        </button>
+    </nav>
+
+    <!-- ==================== منوی دسته‌بندی (Toggle Menu) ==================== -->
+    <div class="category-menu-overlay" id="categoryMenuOverlay"></div>
+    <div class="category-menu" id="categoryMenu" aria-hidden="true">
+        <div class="category-menu-header">
+            <h3>دسته‌بندی محصولات</h3>
+            <button class="category-menu-close" id="closeCategoryMenu" aria-label="بستن">✕</button>
+        </div>
+        <div class="category-menu-list" id="categoryMenuList">
+            <!-- لیست دسته‌بندی‌ها توسط JavaScript پر می‌شود -->
+        </div>
+    </div>
+    <script src="Script/auth.js"></script>
+    <script src="data/data.js"></script>
+    <script src="Script/landing-js.js"></script>
+</body>
+</html>

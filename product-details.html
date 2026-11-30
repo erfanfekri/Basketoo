@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#168653"><title>جزئیات محصول | Basketoo</title>
+  <link rel="icon" type="image/png" href="images/icons/basketoo_cart_icon.png">
+  <link rel="apple-touch-icon" href="images/icons/basketoo_cart_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style/product-details.css">
+</head>
+<body>
+    <header class="top">
+        <div class="wrap bar">
+            <a class="logo" href="index.html">
+                <img src="images/icons/basketoo_logo.png" alt="Basketoo" class="logo-img">
+            </a>
+            <nav class="main-nav" aria-label="منوی اصلی">
+                <a href="index.html" class="nav-shop-btn">🛒 فروشگاه</a>
+                <a href="about.html">درباره ما</a>
+            </nav>
+            <label class="search">
+                <input id="q" type="search" placeholder="جستجو در ۲۰۰ محصول…" aria-label="جستجوی محصول">
+            </label>
+            <button class="cartbtn" id="openCart" aria-label="سبد خرید">
+                🧺<b id="cnt">۰</b>
+            </button>
+            <div class="auth-section" id="authSection">
+                <!-- محتوای این بخش توسط جاوااسکریپت پر می‌شود -->
+                <button class="login-btn" id="openAuthModal" aria-label="ورود یا ثبت نام">
+                    <span>👤</span>
+                    <span>ورود / ثبت نام</span>
+                </button>
+            </div>
+        </div>
+    </header>
+<main class="container">
+  <nav class="breadcrumb"><a href="index.html">خانه</a><span>/</span><a href="index.html#products">فروشگاه</a><span>/</span><span id="crumbName">جزئیات محصول</span></nav>
+  <section class="product-layout" id="productView">
+    <div class="gallery-card"><div class="image-wrap"><span class="discount-badge" id="discountBadge" hidden></span><img id="productImage" src="" alt="" /></div><div class="image-caption">تصویر محصول</div></div>
+    <div class="details-card">
+      <div class="eyebrow" id="categoryName">محصول Basketoo</div><h1 id="productName">در حال بارگذاری محصول...</h1>
+      <div class="brand-row"><span>برند:</span><strong id="brandName">—</strong><span class="dot">•</span><span class="rating-stars" id="ratingStars">★★★★★</span><span class="rating-number" id="ratingNumber">۴.۸</span><a href="#reviews" id="reviewJump">(۱۲ دیدگاه)</a></div>
+      <p class="short-description" id="shortDescription"></p>
+      <div class="price-panel"><div class="price-line"><span class="current-price" id="currentPrice"></span><span class="currency">تومان</span></div><div class="old-price-row" id="oldPriceRow" hidden><del id="oldPrice"></del><span class="discount-text" id="discountText"></span></div><div class="stock-line"><span class="stock-dot"></span><span id="stockText">موجود در انبار</span></div></div>
+      <div class="purchase-row"><div class="quantity-control"><button type="button" id="decrease" aria-label="کاهش تعداد">−</button><output id="quantity">۱</output><button type="button" id="increase" aria-label="افزایش تعداد">+</button></div><button class="add-button" id="addToCart" type="button"><span>＋</span> افزودن به سبد خرید</button></div>
+      <div class="trust-row"><span>✓ ضمانت اصالت کالا</span><span>✓ ارسال سریع</span><span>✓ پرداخت امن</span></div>
+      <div class="meta-row"><span>شناسه محصول: <b id="productId"></b></span><span>واحد فروش: <b id="productUnit"></b></span></div>
+    </div>
+  </section>
+  <section class="info-section"><div class="section-heading"><div><span class="section-kicker">بیشتر بدانید</span><h2>توضیحات محصول</h2></div></div><p id="description" class="description-text"></p><div class="spec-grid"><div><span>نام محصول</span><b id="specName"></b></div><div><span>برند</span><b id="specBrand"></b></div><div><span>دسته‌بندی</span><b id="specCategory"></b></div><div><span>وضعیت موجودی</span><b id="specStock"></b></div></div></section>
+  <section class="info-section reviews-section" id="reviews"><div class="section-heading"><div><span class="section-kicker">تجربه خریداران</span><h2>نظرات و امتیاز کاربران</h2></div><span class="review-summary" id="reviewSummary">★ ۴.۸ از ۵</span></div><div class="review-list" id="reviewList"></div><form class="review-form" id="reviewForm"><h3>نظر خود را ثبت کنید</h3><label>امتیاز شما</label><div class="rating-picker" id="ratingPicker" role="radiogroup" aria-label="انتخاب امتیاز"><button type="button" data-rating="1" aria-label="۱ ستاره">★</button><button type="button" data-rating="2" aria-label="۲ ستاره">★</button><button type="button" data-rating="3" aria-label="۳ ستاره">★</button><button type="button" data-rating="4" aria-label="۴ ستاره">★</button><button type="button" data-rating="5" aria-label="۵ ستاره">★</button></div><label for="reviewText">متن دیدگاه</label><textarea id="reviewText" rows="3" placeholder="تجربه‌تان از این محصول را بنویسید..."></textarea><button class="submit-review" type="submit">ثبت دیدگاه آزمایشی</button><p class="form-note">دیدگاه‌ها در این نسخه نمایشی فقط در همین مرورگر ذخیره می‌شوند.</p></form></section>
+  <section class="related-section"><div class="section-heading"><div><span class="section-kicker">شاید بپسندید</span><h2>محصولات مرتبط</h2></div></div><div class="related-grid" id="relatedProducts"></div></section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<footer class="site-footer">تازه‌مارکت <span>•</span> خریدی تازه و آسان</footer>
+<!-- ==================== سبد خرید (Drawer) ==================== -->
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="سبد خرید" aria-hidden="true">
+    <div class="dh">
+        <h2>سبد خرید</h2>
+        <button class="x" id="closeCart" aria-label="بستن">✕</button>
+    </div>
+    <div class="items" id="items"></div>
+    <div class="df" id="df"></div>
+</aside>
+<script src="Script/auth.js"></script>
+<script src="./data/data.js"></script>
+<script src="./Script/product-details.js"></script>
+</body></html>
