@@ -153,7 +153,6 @@ const PRODUCTS = [
   {"id":78,"category":9,"name":"عسل طبیعی rowse","image":"./images/rowse.jpeg","price":350000,"unit":"بسته","discount":0,"description":"عسل طبیعی با طعمی شیرین و روان، مناسب صبحانه.","rating":{"score":4.1,"count":204}},
   {"id":81,"category":8,"name":" قرص ظرفشویی Finish","image":"./images/finish.jpeg","price":55000,"unit":"بطری","discount":0,"description":"قرص ظرفشویی برای شست‌وشوی مؤثر ظروف.","rating":{"score":4.1,"count":140}},
   {"id":82,"category":8,"name":"صابون Dove","image":"./images/dove2.jpeg","price":20000,"unit":"عدد","discount":0,"description":"صابون ملایم با فرمول مرطوب‌کننده.","rating":{"score":4.5,"count":170}},
-  {"id":83,"category":8,"name":"Ariel مایع لباسشویی","image":"./images/Ariel.jpeg","price":120000,"unit":"بسته","discount":0,"description":"مایع لباسشویی با قدرت لکه‌بری و رایحه‌ی ماندگار.","rating":{"score":3.9,"count":107}},
   {"id":84,"category":8,"name":"کرم نرم کننده nivea","image":"./images/nivea.jpeg","price":15000,"unit":"بسته","discount":0,"description":"کرم مرطوب‌کننده‌ی ملایم برای مراقبت روزانه از پوست.","rating":{"score":3.9,"count":263}},
   {"id":86,"category":8,"name":"خودتراش Gillette","image":"./images/gillette.jpeg","price":65000,"unit":"بسته","discount":0,"description":"خودتراش برای اصلاحی راحت و تمیز.","rating":{"score":4,"count":109}},
   {"id":87,"category":8,"name":"شامپو Dove","image":"./images/dove.jpeg","price":95000,"unit":"بطری","discount":0,"description":"شامپوی ملایم برای نرمی و مراقبت از مو.","rating":{"score":4.8,"count":98}},
